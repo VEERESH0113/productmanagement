@@ -250,3 +250,13 @@ http://localhost:8080/
   - Validation failures confirmed returning HTTP `400` with clear field errors.
   - Non-existent resource lookups confirmed returning HTTP `404`.
   - Frontend responsiveness, modal operations, real-time alert banners, and dynamic dashboard card updates confirmed on Chrome / modern browsers.
+
+
+
+
+  output link:  http://localhost:8080/
+
+
+
+
+<img width="1917" height="790" alt="image" src="https://github.com/user-attachments/assets/b31e4e29-9836-4b3e-a855-21cca1f7f5da" />
