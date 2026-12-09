@@ -259,3 +259,4 @@ http://localhost:8080/
 
 
 <img width="1917" height="790" alt="image" src="https://github.com/user-attachments/assets/b31e4e29-9836-4b3e-a855-21cca1f7f5da" />
+project URL: "https://glistening-passion-production-be352bcc.up.railway.app/"
